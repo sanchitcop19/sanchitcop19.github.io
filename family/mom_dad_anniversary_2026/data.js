@@ -14,9 +14,6 @@
    caption. A moment with no photo renders as a quiet italic
    interlude.
 
-   The setup panel at the bottom shows until weddingDate is set
-   and there's at least one moment.
-
    Adding more:  ./add-photos.sh ~/some/folder
    Publishing:   git add . && git commit -m "photos" && git push
    ============================================================ */
