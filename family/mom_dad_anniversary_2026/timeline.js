@@ -122,14 +122,20 @@
 
   /* ── Poem ──────────────────────────────────────────────── */
 
-  var poem = Array.isArray(DATA.poem) ? DATA.poem.filter(Boolean) : [];
+  /* A "" entry in the poem list starts a new stanza. Lines in a stanza sit
+     together; without any "" entries every line gets its own gap. */
+  var poemRaw = Array.isArray(DATA.poem) ? DATA.poem : [];
+  var poem = poemRaw.filter(Boolean);
+  var hasStanzas = poem.length && poemRaw.some(function (l) { return !l; });
   var poemSection = $("poem");
   var poemAccessible = $("poem-accessible");
   var poemMeasure = $("poem-measure");
   var poemTyped = $("poem-typed");
 
   if (poem.length && poemSection && poemAccessible && poemMeasure && poemTyped) {
-    var fullPoem = poem.join("\n\n");
+    var fullPoem = hasStanzas
+      ? poemRaw.join("\n").replace(/\n{2,}/g, "\n\n").trim()
+      : poem.join("\n\n");
     poemAccessible.textContent = poem.join(" ");
     poemMeasure.textContent = fullPoem;
 
