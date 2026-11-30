@@ -36,10 +36,11 @@ window.BIRTHDAY = {
     /* ── A poem before the timeline ───────────────────────── */
     
     poem: [
-        "You're first on the dance floor before the first song is through,",
-        "and every shy uncle gets braver by watching you two.",
+        "First on the dance floor before the first song is through,",
+        "every shy uncle gets braver watching you two.",
         "From Kashmir on horseback to a naan like a rug,",
         "every mountain and canyon still ends in a hug.",
+        "",
         "In the rain with one umbrella, Dad wrestles each spoke,",
         "while Mom sits there, unbothered, enjoying the joke.",
         "Whatever I've got that is steady and true,",
