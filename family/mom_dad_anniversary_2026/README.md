@@ -37,7 +37,6 @@ for how the dates are worked out.
 
 - `data.js` is the only file you need to touch. The global is still called
   `BIRTHDAY` so the caption editor can read it.
-- The poem in `data.js` is a starter. Swap in your own lines.
 - The setup panel at the bottom shows until `weddingDate` is set and there's at
   least one moment.
 - Honours `prefers-reduced-motion`: no count-up, no drifting hearts.
