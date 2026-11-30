@@ -43,8 +43,8 @@ window.BIRTHDAY = {
         "",
         "In the rain with one umbrella, Dad wrestles each spoke,",
         "while Mom sits there, unbothered, enjoying the joke.",
-        "Whatever I've got that is steady and true,",
-        "I picked up for free, from the front row, with you.",
+        "Whatever is steady in me, whatever is true,",
+        "I learned it, year after year, from the two of you.",
     ],
 
     /* ── The timeline ─────────────────────────────────────── */
