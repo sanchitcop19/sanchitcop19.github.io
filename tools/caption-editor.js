@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Local caption editor for a friends/<name>_2026 timeline page.
+// Local caption editor for a friends/ or family/ <name>_2026 timeline page.
 //
 //   node tools/caption-editor.js [folder]     (default: makayla_2026)
 //
@@ -18,7 +18,8 @@ const name = process.argv[2] || "makayla_2026";
 if (!/^[a-z0-9_]+$/i.test(name)) throw new Error("bad folder name");
 
 const REPO = path.resolve(__dirname, "..");
-const DIR = path.join(REPO, "friends", name);
+const ROOT = ["friends", "family"].find((r) => fs.existsSync(path.join(REPO, r, name))) || "friends";
+const DIR = path.join(REPO, ROOT, name);
 const DATA = path.join(DIR, "data.js");
 const PHOTOS = path.join(DIR, "photos");
 const TOKEN = crypto.randomBytes(16).toString("hex");
@@ -67,7 +68,7 @@ function git(args) {
 }
 
 async function publish() {
-  await git(["add", path.join("friends", name)]);
+  await git(["add", path.join(ROOT, name)]);
   const staged = await git(["diff", "--cached", "--name-only"]);
   if (staged) {
     await git(["commit", "-m", `feat: update ${name} captions`, "-m", "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"]);
