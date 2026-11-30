@@ -23,7 +23,6 @@
 
   var name = (DATA.name || "").trim() || "Mom & Dad";
   var wedding = parseDate(DATA.weddingDate);
-  var isPlaceholder = !wedding;
 
   /* "YYYY-MM-DD" → local midnight on that day, or null. */
   function parseDate(value) {
@@ -286,12 +285,6 @@
     list.appendChild(empty);
     var spine = document.querySelector(".spine");
     if (spine) spine.style.display = "none";
-  }
-
-  /* The setup panel only shows until the wedding date and a first moment are in. */
-  if (isPlaceholder || !MOMENTS.length) {
-    var setup = $("setup");
-    if (setup) setup.hidden = false;
   }
 
   /* ── Reveal on scroll ────────────────────────────────────── */
