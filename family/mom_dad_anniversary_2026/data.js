@@ -66,81 +66,21 @@ window.BIRTHDAY = {
        and fill this list in for you. */
 
     moments: [
-        {
-            photo:   "photos/01-snow-day.jpg",
-            date:    "2000s",
-            title:   "Little me, big snow",
-        },
-        {
-            photo:   "photos/02-dance-floor.jpg",
-            date:    "2017",
-            title:   "First on the dance floor",
-        },
-        {
-            photo:   "photos/03-red-dress-dance.jpg",
-            date:    "2017",
-            title:   "Showstoppers",
-        },
-        {
-            photo:   "photos/04-flower-wall-dance.jpg",
-            date:    "2018",
-            title:   "In perfect step",
-        },
-        {
-            photo:   "photos/05-with-friends.jpg",
-            date:    "2019",
-            title:   "Adopted by my friends",
-        },
-        {
-            photo:   "photos/06-by-the-sea.jpg",
-            date:    "2020",
-            title:   "By the sea",
-        },
-        {
-            photo:   "photos/07-christmas-eve-hike.jpg",
-            date:    "2020",
-            title:   "Christmas Eve on the trail",
-        },
-        {
-            photo:   "photos/08-forest-walk.jpg",
-            date:    "2021",
-            title:   "New year, new trails",
-        },
-        {
-            photo:   "photos/09-grand-canyon.jpg",
-            date:    "2021",
-            title:   "At the Grand Canyon",
-        },
-        {
-            photo:   "photos/10-giant-naan.jpg",
-            date:    "2023",
-            title:   "A naan for the whole family",
-        },
-        {
-            photo:   "photos/11-mount-rainier.jpg",
-            date:    "2023",
-            title:   "Mount Rainier",
-        },
-        {
-            photo:   "photos/12-idaho.jpg",
-            date:    "2024",
-            title:   "Idaho",
-        },
-        {
-            photo:   "photos/14-kashmir-horses.jpg",
-            date:    "2025",
-            title:   "Kashmir on horseback",
-        },
-        {
-            photo:   "photos/13-fall-colors.jpg",
-            date:    "2025",
-            title:   "Fall colors",
-        },
-        {
-            photo:   "photos/15-rainforest-umbrella.jpg",
-            date:    "2025",
-            title:   "Camping in the rain",
-        },
+        { photo: "photos/01-snow-day.jpg", date: "2000s", title: "That one time I made a fuss for no reason" },
+        { photo: "photos/02-dance-floor.jpg", date: "2017", title: "King and queen of the dance floor" },
+        { photo: "photos/03-red-dress-dance.jpg", date: "2017", title: "Stealing the spotlight again" },
+        { photo: "photos/04-flower-wall-dance.jpg", date: "2018", title: "Caught in the act" },
+        { photo: "photos/05-with-friends.jpg", date: "2019", title: "My friends love being fed by you folks" },
+        { photo: "photos/06-by-the-sea.jpg", date: "2020", title: "I probably complained about not wanting my picture taken before this lol" },
+        { photo: "photos/07-christmas-eve-hike.jpg", date: "2020", title: "Showing off my new state" },
+        { photo: "photos/08-forest-walk.jpg", date: "2021", title: "Mom running cold as always" },
+        { photo: "photos/09-grand-canyon.jpg", date: "2021", title: "Anniversary trip to the grandest of canyons" },
+        { photo: "photos/10-giant-naan.jpg", date: "2023", title: "XL naan as promised" },
+        { photo: "photos/11-mount-rainier.jpg", date: "2023", title: "Beautiful couple in front of an ugly mountain" },
+        { photo: "photos/14-kashmir-horses.jpg", date: "2023", title: "The one where everyone complained" },
+        { photo: "photos/15-rainforest-umbrella.jpg", date: "2024", title: "Camping in the rain" },
+        { photo: "photos/12-idaho.jpg", date: "2024", title: "Consolation fall trip to Idaho of all places" },
+        { photo: "photos/13-fall-colors.jpg", date: "2024", title: "The one with a feast for the eyes" },
     ],
 
     /* ── The closing note ─────────────────────────────────── */
