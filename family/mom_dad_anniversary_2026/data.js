@@ -134,10 +134,22 @@ window.BIRTHDAY = {
             caption: "Dad on selfie duty while Mom takes the throne.",
         },
         {
+            photo:   "photos/14-kashmir-horses.jpg",
+            date:    "Spring 2025",
+            title:   "Kashmir on horseback",
+            caption: "Snow on the peaks, pines all around, and Dad riding like he was born in the saddle.",
+        },
+        {
             photo:   "photos/13-fall-colors.jpg",
             date:    "Fall 2025",
             title:   "Fall colors",
             caption: "Red leaves, tall pines, and the two of you, still each other's favorite view.",
+        },
+        {
+            photo:   "photos/15-rainforest-umbrella.jpg",
+            date:    "Fall 2025",
+            title:   "Camping in the rain",
+            caption: "Dad on umbrella duty, Mom supervising. Teamwork, as always.",
         },
     ],
 
