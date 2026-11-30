@@ -1,6 +1,6 @@
 # Mom & Dad's anniversary timeline
 
-Live at **https://sanchitcop19.github.io/friends/mom_dad_anniversary_2026/**
+Live at **https://sanchitcop19.github.io/family/mom_dad_anniversary_2026/**
 
 Same idea as the birthday pages (poem, then a photo timeline, then a closing
 note), in gold and rose instead of teal, with two anniversary-only bits:
@@ -30,7 +30,7 @@ Or from this folder:
 ```
 
 It resizes everything into `photos/` and prints `moments` entries with the
-dates filled in. Paste them into `data.js`. See `../makayla_2026/README.md`
+dates filled in. Paste them into `data.js`. See `../../friends/makayla_2026/README.md`
 for how the dates are worked out.
 
 ## Notes

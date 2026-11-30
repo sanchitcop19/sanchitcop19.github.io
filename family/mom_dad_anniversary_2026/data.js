@@ -133,6 +133,12 @@ window.BIRTHDAY = {
             title:   "Idaho",
             caption: "Dad on selfie duty while Mom takes the throne.",
         },
+        {
+            photo:   "photos/13-fall-colors.jpg",
+            date:    "Fall 2025",
+            title:   "Fall colors",
+            caption: "Red leaves, tall pines, and the two of you, still each other's favorite view.",
+        },
     ],
 
     /* ── The closing note ─────────────────────────────────── */
