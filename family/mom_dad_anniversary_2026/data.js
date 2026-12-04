@@ -24,7 +24,7 @@ window.BIRTHDAY = {
     name: "Mom & Dad",
 
     /* YYYY-MM-DD. Leave blank to hide the counter. */
-    weddingDate: "",
+    weddingDate: "1996-12-01",
 
     /* Leave blank and it becomes "Happy 30th Anniversary ♥"
        (or whichever number it is) once weddingDate is set. */
